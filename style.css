@@ -1,0 +1,29 @@
+body{
+    background-image: url(assets/backgroundfofinho.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1{
+    text-align: center;
+    color: black;
+    font-size: 90px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+a .button{
+    background-color: rgb(223, 100, 211);
+    padding: 30px;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    color: black;
+    position: relative;
+    top: 30px;
+    cursor: pointer;
+
+}
